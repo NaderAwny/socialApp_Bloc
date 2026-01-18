@@ -1,0 +1,91 @@
+﻿
+> Configure project :gradle
+WARNING: Unsupported Kotlin plugin version.
+The `embedded-kotlin` and `kotlin-dsl` plugins rely on features of Kotlin `1.9.0` that might work differently than in the requested version `1.9.20`.
+
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors
+> Task :gradle:compileKotlin UP-TO-DATE
+> Task :gradle:compileJava NO-SOURCE
+> Task :gradle:compileGroovy NO-SOURCE
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources UP-TO-DATE
+> Task :gradle:classes UP-TO-DATE
+> Task :gradle:jar UP-TO-DATE
+.\gradlew.bat : 
+At line:1 char:13
++ cd android; 
+.\gradlew.bat clean 
+assembleDebug 2>&1 
+| Out-File -FilePa 
+...
++             ~~~~~~
+~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~
+    + CategoryInfo  
+            : NotS  
+  pecified: (:Str   
+ ing) [], Remote    
+Exception
+    + FullyQualifie 
+   dErrorId : Nati  
+  veCommandError
+ 
+FAILURE: Build 
+failed with an 
+exception.
+
+* Where:
+Build file 'D:\flutt
+erproject\Flutter-Be
+ginners-Projects-mai
+n\Flutter-Beginners-
+Projects-main\chat_a
+pp\android\app\build
+.gradle' line: 2
+
+* What went wrong:
+An exception 
+occurred applying 
+plugin request [id: 
+'com.android.applica
+tion']
+> Failed to apply 
+plugin 'com.android.
+internal.version-che
+ck'.
+   > Minimum 
+supported Gradle 
+version is 8.4. 
+Current version is 
+8.3. If using the 
+gradle wrapper, try 
+editing the 
+distributionUrl in D
+:\flutterproject\Flu
+tter-Beginners-Proje
+cts-main\Flutter-Beg
+inners-Projects-main
+\chat_app\android\gr
+adle\wrapper\gradle-
+wrapper.properties 
+to 
+gradle-8.4-all.zip
+
+* Try:
+> Run with 
+--stacktrace option 
+to get the stack 
+trace.
+> Run with --info 
+or --debug option 
+to get more log 
+output.
+> Run with --scan 
+to get full 
+insights.
+> Get more help at h
+ttps://help.gradle.o
+rg.
+
+BUILD FAILED in 1s
+5 actionable tasks: 1 executed, 4 up-to-date
